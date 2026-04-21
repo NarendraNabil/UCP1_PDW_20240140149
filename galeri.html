@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog - Rental UMY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Katalog Kendaraan Kami</h2>
+        
+        <div class="galeri-grid">
+            <img src="img/hondabeat.jpg" alt="Motor 1">
+            <img src="img/nmax.jpg" alt="Motor 2">
+            <img src="img/mobilavanza.jpg" alt="Mobil 1">
+            <img src="img/brio.jpg" alt="Mobil 2">
+            <img src="img/vario.jpg" alt="Motor 3">
+            <img src="img/hondasupra.jpeg" alt="Motor 4">
+        </div>
+
+        <div class="video-container">
+            <h2>Video Profil & Promosi</h2>
+            <p>Tonton video di bawah ini untuk melihat kualitas armada kami.</p>
+            
+            <video id="videoPromosi" width="100%" style="max-width: 600px; border-radius: 8px;">
+                <source src="video/promosi.mp4" type="video/mp4">
+            </video>
+
+            <br>
+            <button onclick="mainkanVideo()" class="btn" style="background-color: #28a745;">▶ Putar Video</button>
+            <button onclick="hentikanVideo()" class="btn" style="background-color: #dc3545;">⏸ Jeda Video</button>
+        </div>
+
+        <br><br>
+        <a href="index.html" class="btn btn-secondary">Kembali ke Halaman Utama</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

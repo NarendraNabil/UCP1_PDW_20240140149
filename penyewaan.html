@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan - Rental UMY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Form Booking Kendaraan</h2>
+        
+        <form id="formSewa" onsubmit="prosesPemesanan(event)">
+            <label>Nama Penyewa:</label>
+            <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+
+            <label>Nomor WhatsApp:</label>
+            <input type="text" id="whatsapp" placeholder="Contoh: 08123456789" required>
+
+            <label>Jenis Kendaraan:</label>
+            <select id="jenis" required>
+                <option value="">-- Pilih Jenis --</option>
+                <option value="Motor">Motor</option>
+                <option value="Mobil">Mobil</option>
+            </select>
+
+            <label>Nama Kendaraan (Merek/Tipe):</label>
+            <select id="kendaraan" required>
+                <option value="">-- Pilih Kendaraan --</option>
+                <option value="Honda Beat">Honda Beat</option>
+                <option value="Yamaha NMAX">Yamaha NMAX</option>
+                <option value="Yamaha NMAX">Honda Vario</option>
+                <option value="Toyota Avanza">Toyota Avanza</option>
+                <option value="Honda Brio">Honda Brio</option>
+                <option value="Honda Brio">Honda Supra 125</option>
+            </select>
+
+            <label>Tanggal & Waktu Penyewaan:</label>
+            <input type="datetime-local" id="tanggal" required>
+
+            <button type="submit" class="btn" style="background-color: #28a745; margin-top: 25px;">Submit Pesanan</button>
+        </form>
+
+        <br>
+        <a href="index.html" class="btn btn-secondary">Kembali ke Halaman Utama</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
